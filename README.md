@@ -1,9 +1,9 @@
-- 👋 Hi, I’m @rassaerr
-- 👀 I’m interested in all fancy stuff
-- 💞️ I’m looking to collaborate on any interesting new projects
-- 📫 How to reach me on email: rudi.rassaerts@gmail.com
+# Hi, I'm @rassaerr 👋 _(aka **belgianIbex**)_
 
-<!---
-rassaerr/rassaerr is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+Ultra-trail runner, endurance enthusiast, and all-round fan of **interesting, fancy stuff**—whether that's out on the hills or tinkering with new projects.
+
+- 🏃 **On the trails:** Completed mountain races including the Matterhorn Ultraks, Azores Trail, and Transvulcania
+- 🇪🇸 **Out in Andalucía:** Spending several months a year in southern Spain exploring and taking part in **Los Bandidos** events—running, road cycling, and open-water swimming
+- 🌍 **Elsewhere:** Long-distance hiking, uphill mountain biking, India, and spiritual/mystic topics
+- 💞️ **Collaborating on:** Any intriguing new projects—especially if they're creative or a bit unconventional
+- 📫 **Get in touch:** rudi.rassaerts@gmail.com
